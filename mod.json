@@ -1,11 +1,11 @@
 {
-  "geode": "v5.11.2",
+  "geode": "5.11.2",
   "gd": {
     "android": "2.2081"
   },
   "id": "theoxi9.button-music-fix",
   "name": "Button Music Fix",
-  "version": "v0.1.1",
+  "version": "v0.1.2",
   "developer": "Theoxi9",
   "description": "A pause-menu tool to resynchronize level music."
 }
